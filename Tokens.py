@@ -1,0 +1,137 @@
+'''
+TOKENS --> Tokens are the building blocks for a script..
+Keywords,Literals,Identifiers,Punctuations,Variables,Operators..
+There are 35 Keywords in python, which have their own meaning..
+if,else,for,while,True,False,None..
+All keywords are lower case except True,False,None..
+
+Variables --> It is a storage placeholder or it is a named memory location which holds the value..
+We can even use underscore as a variable.We can start with upppercase,lower cases
+but we cannot start with a number,symbol,we also cannot have spaces in between
+
+name = "Tanusri"
+place = "Vizag"
+batch = "DA-VSP-010"
+age = 21
+print(name)
+print(age)
+print(place)
+#1batch = 'marvel' # you cannot use numbers
+#%batch = 'tony' # you cannot use symbols
+#email id = 'thanusripotnuri@gmail.com' #we use underscore to combine multiple words
+#print(email_id)
+_ = 5
+print(_)
+#True = 40 # you cannot use keywords as variable names
+#print(True)
+
+#Multiassignment of variables
+a=10
+a,b=a,'codegnan'
+print(a,b)
+print(a)
+print(b)
+#a,b=10,4,'pull' #value error
+#print(a)
+#a,b=b,a
+#print(a)
+#print(b)
+#a,b=b,a;print(a)
+a,b,c,d=9,4,'vizag',True
+print(d)
+a,b,c,d=9,4,'vizag',true #raises a name error
+print(d)
+
+#Identifiers --> Identifiers are names given to variables,functions,classes,modules...
+#They also follow the rules of variables....
+a,b,c="codegnan",8,6
+print(a)
+
+
+
+#Literals,Punctuators,operators...
+
+
+#Literals --> These are the constants assigned to a variables
+name="tanusri"
+age=20
+price=45,20
+validation=True
+print(type(age))
+print(type(validation))
+
+#Punctuations --> They help us in storing data --> (),{},[]
+#[] --> Lists,() --> Truples,{} --> dictionaries and sets
+
+#Operators -->Operators perform operations over operands
+# +,-,*,/,**,% (modulus), //
+
+price = 1250
+discount = 0.10
+tax = 0.05
+bill = (price -(price*discount))
+final_bill = bill + (bill*tax)
+print(final_bill)
+
+
+#Datatypes --> Built-in datatypes --> Numeric, Boolean
+#None type, Sequences (collections) --> strings, lists, Truples, Sets, Dictionaries
+#(Mapping)
+#python by default alloes type (Implicit)
+
+#Numeric --> int, float, complex 
+#integer --> fixed quantities 0-9
+age=22
+print(age)
+print(type(age))
+
+#float --> discount,prices,temp,pressure,humidity...
+discount = 0.5
+temperature = 33.5
+rainfall = 12.3
+humidity = 2.5
+print(discount)
+print(type(discount))
+
+
+#Complex --> complex is a combinations of real and imaginary
+data = 2+i4
+# cannot be used since we cannot start a vaiable with number # i4 can be used but we avoid to prevent name error
+print(data)
+#we need to use j instead of i
+data = 3+2j
+print(data)
+print(type(data))
+
+
+#Boolean --> validation True/false
+valid = True
+print(valid)
+print(type(valid))
+
+
+#Typecasting --> converting one to another type
+#int --> float,complex,bool
+#every built-in data is a built-in function
+age=5
+b=float(age)
+print(b)
+print(type(b))
+c=float()
+print(c)
+d=complex(age) #converting the complex type...
+print(d)
+e=bool(age) #bool(anything) --> True, bool(nothing) --> False
+print(e)
+print(type(e))
+'''
+d = 45
+print(d)
+
+
+
+
+
+
+
+
