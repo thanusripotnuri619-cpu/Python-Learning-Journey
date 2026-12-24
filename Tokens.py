@@ -129,7 +129,10 @@ d = 45
 print(d)
 
 
-
+price = 100
+age = 45
+print(age)
+print(type(age))
 
 
 
