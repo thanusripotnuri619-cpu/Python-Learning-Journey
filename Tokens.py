@@ -80,7 +80,7 @@ print(final_bill)
 #python by default alloes type (Implicit)
 
 #Numeric --> int, float, complex 
-#integer --> fixed quantities 0-9
+#integer --> fixed quantities 
 age=22
 print(age)
 print(type(age))
@@ -96,7 +96,7 @@ print(type(discount))
 
 #Complex --> complex is a combinations of real and imaginary
 data = 2+i4
-# cannot be used since we cannot start a vaiable with number # i4 can be used but we avoid to prevent name error
+# cannot be used since we cannot start a variable with number # i4 can be used but we avoid to prevent name error
 print(data)
 #we need to use j instead of i
 data = 3+2j
@@ -124,7 +124,7 @@ print(d)
 e=bool(age) #bool(anything) --> True, bool(nothing) --> False
 print(e)
 print(type(e))
-'''
+
 d = 45
 print(d)
 
@@ -133,6 +133,49 @@ price = 100
 age = 45
 print(age)
 print(type(age))
+
+
+#Typecasting float --> int,boolean,complex
+
+temp=23.6
+print(type(temp))
+print(temp)
+print(int(temp))
+print(type(int(temp)))
+print(bool(temp))
+print(type(bool(temp)))
+print(complex(temp))
+print(type(complex(temp)))
+
+
+#Typecasting boolean --> int,float,complex
+
+fact=True
+print(fact)
+print(type(fact))
+print(int(fact))
+print(type(int(fact)))
+print(float(fact))
+print(type(float(fact)))
+print(complex(fact))
+print(type(complex(fact)))
+
+
+#Typrcasting complex --> int,float,boolean
+
+value=2+3j
+print(value)
+print(type(value))
+print(int(value.real))
+print(type(int(value.real)))
+print(float(value.real))
+print(type(float(value.real)))
+print(bool(value.real))
+print(type(bool(value.real)))
+'''
+
+
+
 
 
 
