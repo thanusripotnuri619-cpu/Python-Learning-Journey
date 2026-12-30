@@ -172,12 +172,74 @@ print(float(value.real))
 print(type(float(value.real)))
 print(bool(value.real))
 print(type(bool(value.real)))
+
+Numeric datatypes ----> int,float,complex
+boolean ----> True/False
+
+#boolean ----> validation and checking cases
+password=True
+print(type(password))
+#
+a=int(password)
+print(a)
+print(type(a))
+b=float(password)
+c=complex(password)
+print(b,c)
+d= bool(password)
+print(d)
+print(2+4.5+True+35+2+5j) #int,float,bool,complex performs the arthematic operations
+
+#Sequence Types ---> Lists, Strings,Truples,Sets,Frozensets,Mapping(Dict)
+#sequence is a collection of objects(same/different)
+#Lists ---> List is mutable,ordered,indexed,heterogenous sequences type
+#we enclose it by square brackets, we seperate by commas
+
+sub=['python',1.5,'mysql',1.5,'Aptitude']
+#print(sub)
+#print(type(sub))
+#print(len(sub)) #len() which returns the num of items in a collection
+#print(sub[1])   #indexing strats at 0 and ends at len[sub]-1
+#Mutable --> We can modify the elements in the collection
+#sub[1]="Learning"
+#print(sub)
+
+#Typecasting for above lists---> int,float,complex,bool
+a=int(sub)
+print(a)       #we cannot change the list into int,float,complex but we can change it into bool
+d=bool(sub)
+print(d)
+e=bool([])
+print(e)
+
+#Strings --> Sequence of unicode characters, where we use single,double
+name="Codegnan"
+place="Vizag"
+print(name)
+print(type(name))
+print(len(place))
+print(name[2])
+
+name='578256'   
+print(int(name))
+print(float(name))
+print(bool(name))
+print(complex(name))
+#print(type(name))
+d='1.5'
+c= float(d)
+print(type(d))
+e='[1, 2, 4]'
+print(str(e))
+print(len(e))
+
+#Truple---> its is indexed,ordered,immutable sequence, we can use parenthesis
+#to denote the data....(coordinates,directions)
+
+data=(1,3,5,"tanu")
+print(int(data))
+print(float(data))
+print(bool(data))
+print(str(data))
+print(list[data])
 '''
-
-
-
-
-
-
-
-
