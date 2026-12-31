@@ -242,4 +242,79 @@ print(float(data))
 print(bool(data))
 print(str(data))
 print(list[data])
+
+#Sets,Frozensets and mapping (Dictionaries)
+
+#sets ---> a set is a unique collection of similar or disimila
+
+data=set()
+print(data)
+print(type(data))
+print(len(data))
+data= set([1,5,6,9,4,6])
+print(data)
+print(len(data))
+sub={'maths','python'}
+print(sub)
+print(type(sub))
+#Typecasting-->set-->int,float,bool,complex,str,list,truple,....
+#b=int(data)
+#print(b)
+c=bool(data)
+d=str(complex(float(int(bool(set())))))
+print(d)
+print(type(d))
+
+f=list({1,5,2,1,5,3})
+print(f)
+print(type(f))
+f=tuple({2,2,1,3})
+print(f)
+print(type(f))
+t=str({2,4,6,8})
+print(t)
+print(type(t))
+print(len(t))
+
+#Frozenset--> Frozensetsre immutable,unindexed,unique values only
+g= frozenset([1,3,5,1,7])
+print(g)
+print(type(g))
+print(len(g))
+d= set(g)
+print(d)
+h= str(g)
+print(h)
+print(len(h))
+
+#Mapping obj
+#key_value pairs,keys,must be unique and indexed by keys
+
+user={'id':'CGV0304',
+      'name':'tanu',
+      'age':'20'};
+print(user)
+print(len(user))
+print(user['id'],user['name'])
+
+#Typecasting for dictionaries--->
+
+#comments--->Single line comments--->#
+#Multi line comments(doc string)--->triple single quotes
+#operators---->operators perform operations over operators
+#Arthematic operators--->+,-,*,/(float division),//(float)
+#comparision operators---->
+#assignment operators--->
+#logical operators--->
+price=44
+quantity=2
+print(price*quantity)
+print(price/2)
+print(price//2)
+print(price%2)
+print(price**2)
 '''
+
+
+
+
