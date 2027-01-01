@@ -313,8 +313,64 @@ print(price/2)
 print(price//2)
 print(price%2)
 print(price**2)
+
+
+print(45>35)
+price=1500,max_price=5000
+print(max_price<price)
+
+
+#Assignment operators ---> These operators help us to assign,update the values(=,+=,*=,/=,//=,**=)
+x,y=5,30
+x+=y
+print(x)
+print(y)
+#print(x-=y) is syntaxerror
+
+name,sub='tanu','java'
+print(name,sub)
+name+=sub
+print(name)
+print(sub)
+
+place,city='pune','Vizag'
+a=place>city
+print(a)
+
+#ASCII VALUES ASSIGNED RESPECTIVELY
+
+print(ord('a'))
+print(ord('A'))
+print(ord('z'))
+print(ord('Z'))
+
+
+#Logical operations ---> they rely on multiple conditions --->AND,OR,NOT
+#AND --->Both the conditions has to be satisfied
+#or --> one of the condition has to be satisfied
+#NOT--> interchangable
+
+sub,branch,age,marks='python','data analytics','22','90'
+print(70>32 and sub>branch)
+print(age>=marks or sub<branch)
+
+
+#Membership operators ---> check for the existance in the collection
+#in,not in
+stu='Tanu'
+batch=['sree','Tanu','likki']
+print(stu in batch)
+print(50 in {1,2,50})
+print('20' in '205')
+print('name' in {'name':'codegnan'})
+
+#Input Formating--> accept input from user --> input()
+
+name= input("enter a value") # promt is a must inside the input for it to print value in the output
+print(name)
+print(type(name))
+#input() function can access any type but the output will only be in string
+#integer input
 '''
-
-
-
-
+name=float(input("enter a value:"))
+print(name)
