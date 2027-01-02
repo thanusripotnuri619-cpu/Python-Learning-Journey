@@ -371,6 +371,63 @@ print(name)
 print(type(name))
 #input() function can access any type but the output will only be in string
 #integer input
-'''
 name=float(input("enter a value:"))
 print(name)
+
+
+#price as 300, discount is 10%, gst 5% what is
+
+price=float(input("enter a value:"))
+discount=float(input("enter a discount:"))
+tax=float(input("enter a tax:"))
+discount_price=price-(price*discount)
+final_price=discount_price+(discount_price*tax)
+print(final_price)
+
+#multiple integer inputs
+#space seperated values using split() and comma seperated if split(',')
+
+age,score,marks=map(float,input().split())
+print(age)
+print(score)
+print(marks)
+
+#group of strings
+name,sub =map(str,input("enter:").split())
+print(name,sub)
+
+#list of mapping
+
+names= tuple(map(str,input("enter:").split()))
+print(names)
+
+
+#identity operators--> these are operators will help us to verify
+#identity of an object-->refer memory location
+#is,is not
+a=25
+b=25
+print(id(a))
+print(id(b))
+print(a is b)
+
+
+a=[1,2,3]
+b=a
+#print(b)
+#print(id(a))
+#print(id(b))
+#print(a is b)
+c=[1,2,3]
+print(a==c)
+print(id(c))
+print(id(a))
+print(a is c)
+'''
+#Bitwise operators: performs bitwise operations--> &,|,^
+
+
+
+
+
+
